@@ -1,0 +1,281 @@
+Redesign and upgrade the existing RentEasy Bhiwandi web app into a startup-level, visually premium rental platform.
+
+Maintain Firebase Authentication and Firestore backend.
+
+Do NOT break existing functionality.
+
+Upgrade UI and add new features.
+
+🎨 UI REDESIGN REQUIREMENTS
+
+Use vibrant, premium theme:
+
+Primary Gradient:
+
+Deep Purple (#6A0DAD)
+
+Neon Pink (#FF2E93)
+
+Accent:
+
+Lavender (#E6D6FF)
+
+White cards
+
+Soft glassmorphism blur effect
+
+Rounded 16px corners
+
+Smooth hover transitions
+
+Subtle shadows
+
+Modern startup aesthetic similar to:
+
+Housing.com
+
+Airbnb
+
+Magicbricks (modern version)
+
+🏠 HOMEPAGE REDESIGN
+1️⃣ Hero Section
+
+Full-width gradient background
+
+Animated headline:
+“Find Your Perfect Rental in Bhiwandi”
+
+Subtext
+
+Search bar embedded in hero
+
+CTA buttons:
+
+Explore Rentals
+
+List Your Property
+
+Add floating abstract shapes for modern feel.
+
+2️⃣ Area Quick Filter Cards
+
+Clickable cards:
+
+Kalher
+
+Dhamankar Naka
+
+Bhiwandi Station
+
+Anjurphata
+
+Kamatghar
+
+Padmanagar
+
+Clicking auto-filters properties.
+
+Cards should have icons + gradient hover.
+
+3️⃣ Featured Properties Carousel
+
+Show top 3 properties (highest rent or latest added).
+
+Add auto-slider.
+Modern card design with image overlay gradient.
+
+💜 PROPERTY CARD REDESIGN
+
+Each card must show:
+
+Large image
+
+Rent badge (₹ 12,000 / month)
+
+BHK badge
+
+Balcony icon
+
+Water icon (24/7 badge)
+
+Availability badge (Available / Rented)
+
+Wishlist ❤️ button
+
+Hover zoom animation
+
+Soft gradient overlay
+
+🔥 NEW FEATURES TO ADD
+1️⃣ ❤️ Wishlist Feature
+
+Buyers can:
+
+Click heart icon
+
+Save property
+
+View in “My Wishlist” section
+
+Store saved property IDs in Firestore under:
+savedProperties collection
+
+2️⃣ 📊 Analytics Page (Major Project Feature)
+
+Create separate page:
+
+“Market Insights – Bhiwandi”
+
+Show:
+
+Average rent per area
+
+Most expensive area
+
+Most affordable area
+
+Property count per area
+
+CSS-based bar chart
+
+Gradient progress bars
+
+No external chart library required.
+
+3️⃣ 🏷 Availability Status
+
+Owner can mark property:
+
+Available
+
+Rented Out
+
+Display colored badge:
+
+Green = Available
+
+Red = Rented
+
+4️⃣ 🔎 Smart Recommendation Section
+
+On Buyer Dashboard:
+
+“Recommended For You”
+
+Logic:
+
+Match preferred area
+
+Match budget range
+
+Match BHK type
+
+Show top 3 suggested properties.
+
+5️⃣ 🆚 Compare Properties Feature
+
+Buyer can:
+
+Select 2 properties
+
+Click “Compare”
+
+Show side-by-side comparison table:
+
+Rent
+
+Area
+
+Balcony
+
+Water
+
+Furnished
+
+Parking
+
+6️⃣ ⭐ Verified Owner Badge
+
+If owner email verified:
+Show:
+“Verified Owner” badge on property details page.
+
+🏗 STRUCTURE REQUIREMENTS
+
+Organize properly:
+
+components/
+
+pages/
+
+context/
+
+firebase/
+
+hooks/
+
+No duplicate contexts.
+Ensure FirebaseAuthProvider wraps entire app.
+No runtime errors.
+
+🛡 SECURITY
+
+Role-based UI rendering
+
+Firestore rules enforced
+
+Only owner can edit/delete
+
+Buyer cannot modify properties
+
+📦 FINAL RESULT MUST:
+
+Look premium
+
+Be responsive
+
+Have smooth transitions
+
+Not look basic
+
+Not crash
+
+Not break Firebase integration
+
+🧠 IMPORTANT
+
+Do not simplify features.
+Do not remove analytics.
+Do not remove validation.
+Keep everything stable.
+
+Implement clean, production-ready architecture.
+
+🚀 AFTER UPGRADE
+
+Test:
+
+Login
+
+Add property
+
+Wishlist
+
+Compare
+
+Analytics
+
+Availability toggle
+
+💜 RESULT
+
+This will transform RentEasy into:
+
+Startup-looking platform
+
+Major-project-level system
+
+Visually premium app
+
+Vercel-ready product
